@@ -1,0 +1,6 @@
+{
+  "name": "Piano Arranger",
+  "description": "A dark-mode studio workstation for arranging piano songs by dragging and dropping chord and section blocks, with realistic Tone.js grand piano playback and strict JSON import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
